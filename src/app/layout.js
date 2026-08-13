@@ -1,6 +1,6 @@
 import { Prompt } from "next/font/google";
 import "./globals.css";
-import Navber from "@/component/Navigation"
+import Navigation from "@/componets/Navigation"
 
 const prompt = Prompt({
   subsets: ["thai", "latin"],
@@ -9,8 +9,8 @@ const prompt = Prompt({
 });
 
 export const metadata = {
-  title: "ขายดีดีไซด์",
-  description: "ร้านขายดีเสื้อมือสองเชียงใหม่",
+  title: "SUDTUPUNG",
+  description: "SUDTUPUNG 154",
 };
 
 export default function RootLayout({ children }) {
@@ -19,10 +19,10 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${prompt.variable} h-full antialiased`}
     >
-      <body style={{ fontFamily: 'var(--font-prompt), sans-serif' }}>
-        <Navber />
+      <body className="min-h-full flex flex-col">
+        <Navigation />
         {children}
-        </body>
+      </body>
     </html>
   );
 }
