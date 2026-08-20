@@ -6,7 +6,7 @@ export default function Footersection() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
          
           <div>
-            <h2 className="text-white text-xl font-bold mb-4">Sudtupung</h2>
+            <h2 className="text-white text-xl font-bold mb-4">tuu888</h2>
             <p className="text-sm leading-relaxed mb-4">
               แหล่งรวมสินค้าไอทีและแก็ดเจ็ตที่ทันสมัยที่สุด
               คัดสรรสินค้าคุณภาพเพื่อตอบโจทย์ทุกไลฟ์สไตล์ของคุณ
@@ -29,7 +29,7 @@ export default function Footersection() {
             <ul className="space-y-2 text-sm">
               <li>📍 9 ถ.เวียงแก้ว ต.ศรีภูมิ อ.เมืองเชียงใหม่ จ.เชียงใหม่ 50200</li>
               <li>📞 02-123-4567 (จ.-ศ. 09:00 - 18:00)</li>
-              <li>✉️ support@sudtupung.com</li>
+              <li>✉️ support@tuu888.com</li>
             </ul>
            
             <div className="mt-4 flex space-x-4">
@@ -51,7 +51,7 @@ export default function Footersection() {
         </div>
 
         <div className="border-t border-gray-800 mt-12 pt-8 text-center text-sm text-gray-500">
-          <p>© {new Date().getFullYear()} Sudtupung. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} tuu888. All rights reserved.</p>
         </div>
 
       </div>
